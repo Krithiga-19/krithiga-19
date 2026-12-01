@@ -1,16 +1,100 @@
-## Hi there 👋
 
-<!--
-**Krithiga-19/krithiga-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Krithiga B! 👋
 
-Here are some ideas to get you started:
+### M.Tech Computer Science and Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+🎓 M.Tech CSE – Pondicherry University
+
+💻 Interested in Python Development and Web Development.
+
+🌱 Currently learning software development and
+improving my programming skills.
+
+### Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- Flask
+- Git and GitHub
+
+### Projects
+
+- Smart Job Portal with Skill Gap Analysis
+- Personal Portfolio Website
+- Linux Network Administration Labs
+
+### Connect With Me
+
+- LinkedIn: 
+# Hi, I'm Krithiga B! 👋
+
+### M.Tech Computer Science and Engineering Student
+
+Welcome to my GitHub profile!
+
+🎓 M.Tech CSE – Pondicherry University
+
+💻 Interested in Python Development and Web Development.
+
+🌱 Currently learning software development and
+improving my programming skills.
+
+### Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- Flask
+- Git and GitHub
+
+### Projects
+
+- Smart Job Portal with Skill Gap Analysis
+- Personal Portfolio Website
+- Linux Network Administration Labs
+
+### Connect With Me
+
+- LinkedIn: 
+# Hi, I'm Krithiga B! 👋
+
+### M.Tech Computer Science and Engineering Student
+
+Welcome to my GitHub profile!
+
+🎓 M.Tech CSE – Pondicherry University
+
+💻 Interested in Python Development and Web Development.
+
+🌱 Currently learning software development and
+improving my programming skills.
+
+### Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- Flask
+- Git and GitHub
+
+### Projects
+
+- Smart Job Portal with Skill Gap Analysis
+- Personal Portfolio Website
+- Linux Network Administration Labs
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/krithiga-b-20a757258/
+- Portfolio: https://krithiga-19.github.io/krithiga-portfolio/
+
+  
