@@ -1,100 +1,72 @@
 
-# Hi, I'm Krithiga B! 👋
+# 👋 Hi, I'm Krithiga B
 
 ### M.Tech Computer Science and Engineering Student
+**Python Developer | Web Developer | Software Development Enthusiast**
 
-Welcome to my GitHub profile!
+🎓 Pursuing M.Tech in Computer Science and Engineering at Pondicherry University.
 
-🎓 M.Tech CSE – Pondicherry University
+I enjoy building practical software applications and exploring web technologies. I am continuously improving my programming, problem-solving and software development skills.
 
-💻 Interested in Python Development and Web Development.
+---
 
-🌱 Currently learning software development and
-improving my programming skills.
+## 💻 Technical Skills
 
-### Technical Skills
-
+**Programming**
 - Python
+- C
+
+**Web Technologies**
 - HTML
 - CSS
 - JavaScript
-- MySQL
 - Flask
-- Git and GitHub
 
-### Projects
-
-- Smart Job Portal with Skill Gap Analysis
-- Personal Portfolio Website
-- Linux Network Administration Labs
-
-### Connect With Me
-
-- LinkedIn: 
-# Hi, I'm Krithiga B! 👋
-
-### M.Tech Computer Science and Engineering Student
-
-Welcome to my GitHub profile!
-
-🎓 M.Tech CSE – Pondicherry University
-
-💻 Interested in Python Development and Web Development.
-
-🌱 Currently learning software development and
-improving my programming skills.
-
-### Technical Skills
-
-- Python
-- HTML
-- CSS
-- JavaScript
+**Database**
 - MySQL
-- Flask
-- Git and GitHub
 
-### Projects
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-- Smart Job Portal with Skill Gap Analysis
-- Personal Portfolio Website
-- Linux Network Administration Labs
+---
 
-### Connect With Me
+## 🚀 Featured Projects
 
-- LinkedIn: 
-# Hi, I'm Krithiga B! 👋
+### 1. Smart Job Portal with Skill Gap Analysis
+- Resume analysis and skill matching
+- Job recommendation system
+- Python, Flask and MySQL
 
-### M.Tech Computer Science and Engineering Student
+### 2. Personal Portfolio Website
+- Responsive personal portfolio
+- Multi-page website
+- HTML, CSS and JavaScript
 
-Welcome to my GitHub profile!
+### 3. Python Programming Projects
+- Hangman Game
+- Stock Portfolio Application
+- File Organizer
+- Student Chatbot
 
-🎓 M.Tech CSE – Pondicherry University
+---
 
-💻 Interested in Python Development and Web Development.
+## 🎯 Current Focus
 
-🌱 Currently learning software development and
-improving my programming skills.
+- Improving Python programming
+- Learning advanced web development
+- Practicing Data Structures and Algorithms
+- Building practical software projects
+- Exploring research opportunities in Computer Science
 
-### Technical Skills
+---
 
-- Python
-- HTML
-- CSS
-- JavaScript
-- MySQL
-- Flask
-- Git and GitHub
-
-### Projects
-
-- Smart Job Portal with Skill Gap Analysis
-- Personal Portfolio Website
-- Linux Network Administration Labs
-
-### Connect With Me
+## 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/krithiga-b-20a757258/
 - Portfolio: https://krithiga-19.github.io/krithiga-portfolio/
 
-  
+---
+
+⭐ Thank you for visiting my GitHub profile!
